@@ -1,0 +1,5 @@
+Linux
+Networking
+Python
+Git
+Etchical Hacking
